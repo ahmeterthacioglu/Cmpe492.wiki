@@ -11,7 +11,7 @@ _**When?**_ \
 * Next steps to move forward with the project will be determined.
 
 # Action Items
-* Cited (by Esin's paper) papers for 'persona' examples in LLM studies will be reviewed.
+* Citing(Esin's paper) articles for 'persona' examples in LLM studies will be reviewed.
 * How the similarity between model responses and country responses computed in the paper of Esin will be analyzed.
 * Data of response distributions for each question, segmented by gender, age, and other demographics from Turkey dataset will be extracted.
 * How vLLM works and how to use it will be searched.
