@@ -2,7 +2,7 @@
 _**Where?**_ \
 &nbsp;&nbsp;&nbsp; Online\
 _**When?**_ \
-&nbsp;&nbsp;&nbsp; 07.10.2024 13.00 - 14.00\
+&nbsp;&nbsp;&nbsp; 07.10.2024 13.00 - 14.00
 
 # Agenda
 * Paper of "Towards Measuring the Representation of Subjective Global Opinions in Language Models"(Esin's paper) will be reviewed.
