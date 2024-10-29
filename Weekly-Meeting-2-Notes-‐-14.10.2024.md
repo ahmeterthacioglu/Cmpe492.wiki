@@ -13,3 +13,4 @@ _**When?**_ \
 * vLLM generation will be worked on, and sample prompts will be tested.
 * A persona text file and a CSV file for persona groups will be created.
 * Tools and interfaces for storing and handling semantic and linked data, such as Protege, JSON-LD, Jena - Fuseki, and GraphDB, will be researched.
+* The project’s GitHub page will be enriched and developed further.
