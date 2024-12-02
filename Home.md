@@ -16,6 +16,11 @@ Venue: Hybrid (BM #35 + Meet link to be put here)
 - Extracted
 - ??
 
+## Result
+- final_prompts.csv.gz :  Contains the finalized prompt structure for Turkish survey questions, formatted for model input. Persona + Question + Response Options
+- persona_survey_results_with_counts.csv.gz: Aggregates survey responses with counts for each persona to questions and personas' most popular answer and the answers' percentages.
+- survey_question_mapping.csv: Maps Turkish and English survey questions along with similarity metrics for cross-analysis.
+- persona_counts_with_prompts_tr.csv: with columns(Cinsiyet, Yaş Grubu, Medeni Durum, Çocuk Sahipliği, Eğitim Düzeyi, İş Durumu, Sosyal Sınıf, Yerleşim Yeri, Bölge, Count, and Prompt,) ensuring consistent structure for persona-based data analysis.
 
 
 
