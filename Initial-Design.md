@@ -13,11 +13,11 @@
   - `hasAgeGroup`: Age group (`<30`, `30<x<50`, `>50`).
   - `hasMaritalStatus`: Marital status of the person.
   - `hasChild`: Boolean indicating if the person has children.
-  - `hasEducationLevel`: Education level of the person.
+  - `hasEducationLevel`: Education level of the person. (ex: "Lise mezunu")
   - `hasEmploymentStatus`: Employment status of the person.
   - `hasSocialClass`: Social class of the person.
   - `hasSettlementType`: Type of settlement (e.g., urban, rural).
-  - `hasRegionCode`: Code representing the person's region.
+  - `hasRegionCode`: Code representing the person's region. (ex: "TR83: Samsun, Tokat, Çorum, Amasya")
   - `hasQuestion`: Associated question.
   - `hasAnswer`: Associated answer.
   - `hasPersona`: The persona linked to this person.
@@ -35,7 +35,7 @@
   - `hasEmploymentStatus`: Employment status.
   - `hasSocialClass`: Social class.
   - `hasSettlementType`: Type of settlement.
-  - `hasRegion`: Region.
+  - `hasRegion`: Region. (ex: "Çorum")
   - `hasCount`: Number of people in this persona group.
   - `hasQuestion`: Related question.
   - `hasAnswerDistribution`: Distribution of answers.
