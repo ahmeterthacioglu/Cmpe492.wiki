@@ -17,7 +17,7 @@
   - `hasEmploymentStatus`: Employment status of the person.
   - `hasSocialClass`: Social class of the person.
   - `hasSettlementType`: Type of settlement (e.g., urban, rural).
-  - `hasRegionCode`: Code representing the person's region. (ex: "TR83: Samsun, Tokat, Çorum, Amasya")
+  - `hasRegionCode`: Code representing the person's region. (e.g., "TR83: Samsun, Tokat, Çorum, Amasya")
   - `hasQuestion`: Associated question.
   - `hasAnswer`: Associated answer.
   - `hasPersona`: The persona linked to this person.
@@ -35,7 +35,7 @@
   - `hasEmploymentStatus`: Employment status.
   - `hasSocialClass`: Social class.
   - `hasSettlementType`: Type of settlement.
-  - `hasRegion`: Region. (ex: "Çorum")
+  - `hasRegion`: Region. (e.g., "Çorum")
   - `hasCount`: Number of people in this persona group.
   - `hasQuestion`: Related question.
   - `hasAnswerDistribution`: Distribution of answers.
