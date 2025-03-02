@@ -12,4 +12,4 @@ _**When?**_ \
 # Action Items
 * A statement will be added to the prompts to indicate when certain information is not shared.
 * A script will be developed to provide all prompts to the Gemma model and obtain response distributions.
-* Another meeting arranged to talk about technical details about prompting LLMs.
+* Another meeting will be arranged to talk about technical details about prompting LLMs.
