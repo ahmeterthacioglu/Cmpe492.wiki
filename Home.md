@@ -2,7 +2,7 @@ Cmpe492 Turkish Political Compas Project Notes
 
 ## Meeting:
 Time: 13.00-14.00 on Monday.
-Venue: Hybrid (BM #35 + Meet link to be put here)
+Venue: Hybrid (BM #35 + [meet.google.com/cbx-xwhq-cgt](https://meet.google.com/cbx-xwhq-cgt?hs=224))
 
 ## Relevant links:
 
