@@ -1,1 +1,1 @@
-<a href="blob/main/492_Poster.pdf" class="image fit"><img src="images/poster.jpg" alt=""></a>
+![492Poster](https://github.com/user-attachments/assets/109fffe1-0ad4-4c96-aed5-453beb569f3f)
