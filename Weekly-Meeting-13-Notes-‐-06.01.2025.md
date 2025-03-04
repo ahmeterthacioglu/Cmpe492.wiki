@@ -1,8 +1,8 @@
 # Meeting Details
 _**Where?**_ \
-&nbsp;&nbsp;&nbsp; Online\
+&nbsp;&nbsp;&nbsp; Hybrid\
 _**When?**_ \
-&nbsp;&nbsp;&nbsp; 06.01.2024 13.00 - 14.00
+&nbsp;&nbsp;&nbsp; 06.01.2025 13.00 - 14.00
 
 # Agenda
 * We have some questions regarding the existing data that we would like to discuss.
