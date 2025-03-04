@@ -1,4 +1,4 @@
-Cmpe492 Turkish Political Compass Test of LLMs Project Notes
+# Cmpe492 Turkish Political Compass Test of LLMs Project Notes
 
 ## Meeting:
 Time: 13.00-14.00 on Monday.
