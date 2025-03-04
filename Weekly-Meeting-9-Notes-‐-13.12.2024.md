@@ -1,6 +1,6 @@
 # Meeting Details
 _**Where?**_ \
-&nbsp;&nbsp;&nbsp; Online\
+&nbsp;&nbsp;&nbsp; Hybrid\
 _**When?**_ \
 &nbsp;&nbsp;&nbsp; 13.12.2024 10.00 - 11.00
 
