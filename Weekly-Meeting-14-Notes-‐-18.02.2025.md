@@ -1,6 +1,6 @@
 # Meeting Details
 _**Where?**_ \
-&nbsp;&nbsp;&nbsp; Online\
+&nbsp;&nbsp;&nbsp; Hybrid\
 _**When?**_ \
 &nbsp;&nbsp;&nbsp; 18.02.2025 11.00 - 12.00
 
