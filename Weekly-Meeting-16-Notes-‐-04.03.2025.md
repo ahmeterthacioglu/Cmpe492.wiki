@@ -3,7 +3,7 @@ _**Where?**_ \
 &nbsp;&nbsp;&nbsp; Hybrid\
 _**When?**_ \
 &nbsp;&nbsp;&nbsp; 04.03.2025 11.00 - 12.00
-## Attendees
+### Attendees
 * Suzan Üsküdarlı (Advisor)
 * Ahmet Ertuğrul Hacıoğlu
 * Ceyhun Sonyürek
