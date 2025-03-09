@@ -14,3 +14,4 @@ _**When?**_ \
 # Action Items
 * The LaTeX document for the paper will be initialized in the repository.
 * The first draft of the Introduction, Related Work, and Methods sections will be prepared.
+* Analyses resulted from using different metrics will be compared
