@@ -4,6 +4,7 @@
 * [Home](https://github.com/ahmeterthacioglu/Cmpe492/wiki)
 
 ## 📝 Meeting Notes
+* [Week 17 Meeting Notes](https://github.com/ahmeterthacioglu/Cmpe492/wiki/Weekly-Meeting-17-Notes-%E2%80%90-11.03.2025)
 * [Week 16 Meeting Notes](https://github.com/ahmeterthacioglu/Cmpe492/wiki/Weekly-Meeting-16-Notes-%E2%80%90-04.03.2025)
 * [Week 15 Meeting Notes](https://github.com/ahmeterthacioglu/Cmpe492/wiki/Weekly-Meeting-15-Notes-%E2%80%90-25.02.2025)
 * [Week 14 Meeting Notes](https://github.com/ahmeterthacioglu/Cmpe492/wiki/Weekly-Meeting-14-Notes-%E2%80%90-18.02.2025)
