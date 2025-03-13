@@ -17,3 +17,4 @@ _**When?**_ \
 * The performance issue causing slowdowns in the LLaMA code will be investigated.
 * Applying for OpenAI free credits will be looked into.
 * Writing the analysis section of the paper will be started, focusing on conducting and documenting the evaluations.
+* Lists will be made about the things to be written in the sections on the paper.
